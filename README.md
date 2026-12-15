@@ -10,7 +10,7 @@
 
 這是一套以「能直接完成工作」為標準整理的 Codex skills 精選集，包含可單獨使用的通用技能，以及可按任務階段路由的完整工程工作流。
 
-目前收錄 **131 個通用 skills**，涵蓋工程、除錯、研究、安全、長任務協作、前端設計與內容工作。多數 skill 可單獨安裝；具有相依關係的工作流則提供完整安裝方式。
+目前收錄 **130 個通用 skills**，涵蓋工程、除錯、研究、安全、長任務協作、前端設計與內容工作。多數 skill 可單獨安裝；具有相依關係的工作流則提供完整安裝方式。
 
 **適合：**想快速建立可重複工作流的新手，以及重視證據、風險檢查、工作交接與長任務協作的進階使用者。
 
@@ -64,8 +64,6 @@ Copy-Item -LiteralPath ".\project-state-steward" -Destination $agentSkillsRoot -
 ```
 
 這些條件式協作技能還依賴本機 `~/.codex/harness_docs` 的派遣契約與 `~/.codex/scripts` 的檢查程式；此技能包未包含它們。僅複製上述目錄不足以執行派遣。
-
-`sub-astra-thinker` 是選用的本機整合技能。它需要先配置 `side_astra` 角色、`~/.codex/harness_docs` 中的派遣契約，以及 `~/.codex/scripts` 中的授權 gate；單獨複製 skill 不會啟用子 agent。只有使用者明確叫用時，Sol／Luna Main 才可按需諮詢一位 Astra/medium 唯讀 Thinker。
 
 `4-agent-shift` 為管理系統任務安排 Nox 盤點、Tally 規劃、Rivet 執行、Tock 獨立驗收，Nox／Rivet 預設 Terra medium，Tally／Tock 為 Sol 6.1 medium，由目前 Main 管理並依容量分批派遣。安裝完整目錄後，還需登記隨包的 `four_agent_shift_terra` 與 `four_agent_shift_sol` 角色，並符合主機的模型與派遣規則；不提供雲端常駐或自動夜班服務。詳見 [安裝指南](./docs/GETTING_STARTED.md#4-agent-shift-四位管理系統子代理)。
 
@@ -181,7 +179,6 @@ Worker 預設 Terra medium，Reviewer 預設 Sol 6.1 medium；Main 保留實際�
 [`run`](./run/) ·
 [`save`](./save/) ·
 [`sidekick`](./sidekick/) ·
-[`sub-astra-thinker`](./sub-astra-thinker/) ·
 [`thinker`](./thinker/) ·
 [`staging`](./staging/) ·
 [`step-back-and-think`](./step-back-and-think/) ·

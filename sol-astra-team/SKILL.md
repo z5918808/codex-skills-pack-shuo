@@ -5,7 +5,7 @@ description: Sol 主導，Terra medium 執行與研究，Sol 6.1 medium 獨立�
 
 # Sol Astra Team
 
-Sol 寫程式、整合並交付；Reviewer 審查方向、重複失敗與完成證據。以原文的三個審查時點為機制，參考既有 [sub-astra-thinker](../sub-astra-thinker/SKILL.md) 的唯讀界線、任務授權、證據封包與同一 Thinker 的沿用方式。保留舊技能名稱；本技能 Reviewer 預設 Sol 6.1 medium，名稱本身不要求建立 Astra 角色。
+Sol 寫程式、整合並交付；Reviewer 審查方向、重複失敗與完成證據。以原文的三個審查時點為機制，保留唯讀界線、任務授權、證據封包與同一位審查者的沿用方式。本技能 Reviewer 預設 Sol 6.1 medium，名稱本身不要求建立 Astra 角色。
 
 ## 入口與授權
 
